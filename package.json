@@ -3,14 +3,14 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
+    "start": "node init && ng serve",
     "minifyvendor": "uglifyjs dist/vendor.js --screw-ie8 --compress --mangle --output dist/vendor.js",
     "minifyMain": "uglifyjs dist/main.js --screw-ie8 --compress --mangle --output dist/main.js",
     "minifyPolyfill": "uglifyjs  dist/polyfills.js  --screw-ie8 --compress --mangle --output dist/polyfills.js",
     "minifyScript": "uglifyjs  dist/scripts.js  --screw-ie8 --compress --mangle --output dist/scripts.js",
     "minifyRuntime": "uglifyjs  dist/runtime.js --screw-ie8 --compress --mangle --output dist/runtime.js",
     "minifyAll": "npm run minifyvendor && npm run minifyMain && npm run minifyPolyfill && npm run minifyScript && npm run minifyRuntime",
-    "build": "ng build --extract-css && npm run minifyAll",
+    "build": "node init && ng build --extract-css && npm run minifyAll",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
